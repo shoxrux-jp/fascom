@@ -1,0 +1,1871 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>FASCO</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Volkhov:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="body__main">
+
+        <!-- ==== HEADER ===== -->
+        <header class="header">
+            <nav class="nav">
+                <h1 class="nav__logo">FASCO</h1>
+                <div class="nav__collect">
+                    <li class="nav__item activePage" data-switcher data-tab="1">Home</li>
+                    <li class="nav__item" data-switcher data-tab="2">Shop</li>
+                    <li class="nav__item" data-switcher data-tab="3">Products</li>
+                    <li class="nav__item" data-switcher data-tab="4">Pages</li>
+                    <li class="nav__item" id="signin" data-switcher data-tab="5">Sign in</li>
+                    <button class="nav__item nav__signupbtn" id="signup" data-switcher data-tab="6">Sign Up</button>
+                </div>
+                <div class="nav__icons" id="nav__icons">
+                    <i class="ri-search-line"></i>
+                    <i class="ri-user-3-line" id="logOut__btn"></i>
+                    <i class="ri-star-line" data-switcher data-tab="7"></i>
+                    <i class="ri-shopping-bag-line" data-switcher data-tab="8"></i>
+                </div>
+                <i class="ri-menu-3-fill" id="bars"></i>
+            </nav>
+        </header>
+
+        <div class="menu" id="menu">
+            <div class="menu__top">
+                <div class="menu__header">
+                    <h1 class="menu__logo">FASCO</h1>
+                    <i class="ri-close-fill" id="nav__cancel"></i>
+                </div>
+                <div class="menu__body">
+                    <ul class="menu__collect">
+                        <div class="menu__item nav__item" data-switcher data-tab="1">Home</div>
+                        <li class="menu__item nav__item" data-switcher data-tab="2">Shop</li>
+                        <li class="menu__item nav__item" data-switcher data-tab="3">Products</li>
+                        <li class="menu__item nav__item" data-switcher data-tab="4">Pages</li>
+                        <li class="menu__item nav__item" id="menuSignin" data-switcher data-tab="5">Sign in</li>
+                        <button class="nav__signupbtn nav__item" id="menuSignup" data-switcher data-tab="6">Sign
+                            Up</button>
+                    </ul>
+                    <div class="menu__icons" id="menuIcons">
+                        <i class="ri-search-line"></i>
+                        <i class="ri-user-3-line"></i>
+                        <i class="ri-star-line"></i>
+                        <i class="ri-shopping-bag-line"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="menu__footer">
+                <h1 class="menu__auther">Mr.Kadirov</h1>
+                <div class="menu__icons">
+                    <i class="ri-telegram-fill" id="menu__icon"></i>
+                    <i class="ri-facebook-circle-fill" id="menu__icon"></i>
+                    <i class="ri-instagram-fill" id="menu__icon"></i>
+                    <i class="ri-twitter-fill" id="menu__icon"></i>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="pages">
+            <div class="home page activePage" data-page="1">
+                <!-- ===== HERO ===== -->
+                <section class="hero">
+                    <div class="home__container">
+                        <div class="hero__col">
+                            <img class="hero__col__img" src="./images/hero1.png" alt="img">
+                        </div>
+                        <div class="hero__col__two">
+                            <div class="hero__col__header">
+                                <img src="./images/hero4.png" alt="img" class="col__header__img">
+                            </div>
+                            <div class="hero__col__body">
+                                <h1 class="col__body__text">ULTIMATE</h1>
+                                <h1 class="col__body__sale">SALE</h1>
+                                <p class="col__body__subtext">NEW COLLECTION</p>
+                                <button class="col__body__btn">SHOP NOW</button>
+                            </div>
+                            <div class="hero__col__footer">
+                                <img src="./images/hero5.png" alt="img" class="col__footer__img">
+                            </div>
+                        </div>
+                        <div class="hero__col">
+                            <img class="hero__col__img" src="./images/hero2.png" alt="img">
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ===== BREND ==== -->
+                <section class="brend">
+                    <div class="brend__track">
+                        <img src="./images/chanel.png" alt="img">
+                        <img src="./images/chanel2.png" alt="img">
+                        <img src="./images/chanel3.png" alt="img">
+                        <img src="./images/chanel4.png" alt="img">
+                        <img src="./images/chanel5.png" alt="img">
+
+                        <img src="./images/chanel.png" alt="img">
+                        <img src="./images/chanel2.png" alt="img">
+                        <img src="./images/chanel3.png" alt="img">
+                        <img src="./images/chanel4.png" alt="img">
+                        <img src="./images/chanel5.png" alt="img">
+                    </div>
+                </section>
+
+                
+<!-- ===== MONTHLY DEALS === -->
+                <section class="monthly__deals">
+                    <div class="monthly__container">
+                        <div class="monthly__data">
+                            <h1 class="monthly__title">Deals Of The Month</h1>
+                            <p class="monthly__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                                Scelerisque
+                                duis
+                                ultrices sollicitudin aliquam sem. Scelerisque duis ultrices sollicitudin
+                            </p>
+                            <button class="monthly__shopbtn">Buy Now</button>
+
+                            <div class="monthly__time">
+                                <p class="monthly__time__title">Hurry, Before It’s Too Late!</p>
+                                <div class="monthly__time__data">
+                                    <div class="monthly__time__dataItem">
+                                        <div class="monthly__time__box" id="day"></div>
+                                        <p class="monthly__time__boxText">Days</p>
+                                    </div>
+                                    <div class="monthly__time__dataItem">
+                                        <div class="monthly__time__box" id="hours"></div>
+                                        <p class="monthly__time__boxText">Hr</p>
+                                    </div>
+                                    <div class="monthly__time__dataItem">
+                                        <div class="monthly__time__box" id="minut"></div>
+                                        <p class="monthly__time__boxText">Mins</p>
+                                    </div>
+                                    <div class="monthly__time__dataItem">
+                                        <div class="monthly__time__box" id="second"></div>
+                                        <p class="monthly__time__boxText">Sec</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="monthly__carusel">
+                            <div class="monthly__carusel__control">
+                                <button class="prevBtn"><i class="ri-arrow-left-wide-fill"></i></button>
+                                <button class="nextBtn"><i class="ri-arrow-right-wide-fill"></i></button>
+                            </div>
+                            <div class="cmonthly__carusel__flex">
+
+                                <div class="monthly__carusel__container">
+                                    <div class="slide fede">
+                                        <img src="./images/pop.png" alt="img">
+                                        <div class="slide__box">
+                                            <span class="slide__box__num">01 <span></span> Spring Sale</span>
+                                            <p class="slide__box__text">30% OFF</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="slide fede">
+                                        <img src="./images/pop1.png" alt="img">
+
+                                    </div>
+                                    
+
+                                    <div class="slide fede">
+                                        <img src="./images/pop1.png" alt="img">
+                                    </div>
+                                </div>
+
+                                <div class="dot__group" style="text-align: start;">
+                                    <span class="dot active">
+                                        <div></div>
+                                    </span>
+                                    <span class="dot">
+                                        <div></div>
+                                    </span>
+                                    <span class="dot">
+                                        <div></div>
+                                    </span>
+                                    <span class="dot">
+                                        <div></div>
+                                    </span>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+
+           
+                <!-- ===== Arrivals ======== -->
+                <section class="arrivals">
+                    <div class="arrivals__container">
+                        <h1 class="arrivals__title">New Arrivals</h1>
+                        <p class="arrivals__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Scelerisque
+                            duis
+                            ultrices sollicitudin aliquam sem. Scelerisque duis ultrices sollicitudin
+                        </p>
+                        <div class="arrivals__nav">
+                            <button class="arrivals__navBtn" data-switcherTwo data-tab="1">Men’s Fashion</button>
+                            <button class="arrivals__navBtn activeFashion" data-switcherTwo data-tab="2">Women’s
+                                Fashion</button>
+                            <button class="arrivals__navBtn" data-switcherTwo data-tab="3">Women Accessories</button>
+                            <button class="arrivals__navBtn" data-switcherTwo data-tab="4">Men Accessories</button>
+                            <button class="arrivals__navBtn" data-switcherTwo data-tab="5">Discount Deals</button>
+                        </div>
+                        <div class="arrivals__collect">
+                            <div class="mens__fashion fashion" data-pageTwo="1" id="mens">
+                                
+                            </div>
+
+                            <div class="womans__fashion fashion activeFashion" data-pageTwo="2" id="product">
+
+                            </div>
+
+                            <div class="woman__fashion fashion" data-pageTwo="3" id="woman">
+                             
+                            </div>
+
+                            <div class="men__fashion fashion" data-pageTwo="4">
+                                <div class="arrivals__collect__card">
+                                    <div class="arrivals__card__header">
+                                        <img src="./images/arivals1.png" alt="">
+                                    </div>
+                                    <div class="arrivals__card__body">
+                                        <div class="arrivals__card__bodyBox">
+                                            <p>Men's watch</p>
+                                            <div class="arrivals__card__star">
+                                                <img src="./images/Vector.svg" alt="img">
+                                         <img src="./images/Vector.svg" alt="img">
+                                               <img src="./images/Vector.svg" alt="img">
+                                                <img src="./images/Vector.svg" alt="img">
+                                            <img src="./images/Vector.svg" alt="img">
+                                            </div>
+                                        </div>
+                                        <p class="arrivals__card__auther">Al Karam</p>
+
+                                        <p class="arrivals__card__costumer">(4.1k) Customer Reviews</p>
+                                    </div>
+                                    <div class="arrivals__card__footer">
+                                        <p class="arrivals__card__footerText">$95.50</p>
+                                        <p class="arrivals__card__footerSold">Almost Sold Out</p>
+                                    </div>
+                                </div>
+
+                                <div class="arrivals__collect__card">
+                                    <div class="arrivals__card__header">
+                                        <img src="./images/arivals2.png" alt="">
+                                    </div>
+                                    <div class="arrivals__card__body">
+                                        <div class="arrivals__card__bodyBox">
+                                            <p>Borsalino</p>
+                                            <div class="arrivals__card__star">
+                                                    <img src="./images/Vector.svg" alt="img">
+                                         <img src="./images/Vector.svg" alt="img">
+                                               <img src="./images/Vector.svg" alt="img">
+                                                <img src="./images/Vector.svg" alt="img">
+                                            <img src="./images/Vector.svg" alt="img">
+                                            </div>
+                                        </div>
+                                        <p class="arrivals__card__auther">Al Karam</p>
+
+                                        <p class="arrivals__card__costumer">(4.1k) Customer Reviews</p>
+                                    </div>
+                                    <div class="arrivals__card__footer">
+                                        <p class="arrivals__card__footerText">$95.50</p>
+                                        <p class="arrivals__card__footerSold">Almost Sold Out</p>
+                                    </div>
+                                </div>
+
+                                <div class="arrivals__collect__card">
+                                    <div class="arrivals__card__header">
+                                        <img src="./images/arivals3.png" alt="">
+                                    </div>
+                                    <div class="arrivals__card__body">
+                                        <div class="arrivals__card__bodyBox">
+                                            <p>Cartier Eyewear</p>
+                                            <div class="arrivals__card__star">
+                                        <img src="./images/Vector.svg" alt="img">
+                                         <img src="./images/Vector.svg" alt="img">
+                                               <img src="./images/Vector.svg" alt="img">
+                                                <img src="./images/Vector.svg" alt="img">
+                                            <img src="./images/Vector.svg" alt="img">
+                                            </div>
+                                        </div>
+                                        <p class="arrivals__card__auther">Al Karam</p>
+
+                                        <p class="arrivals__card__costumer">(4.1k) Customer Reviews</p>
+                                    </div>
+                                    <div class="arrivals__card__footer">
+                                        <p class="arrivals__card__footerText">$95.50</p>
+                                        <p class="arrivals__card__footerSold">Almost Sold Out</p>
+                                    </div>
+                                </div>
+
+                                <div class="arrivals__collect__card">
+                                    <div class="arrivals__card__header">
+                                        <img src="./images/arivals5.png" alt="">
+                                    </div>
+                                    <div class="arrivals__card__body">
+                                        <div class="arrivals__card__bodyBox">
+                                            <p>suede loafers</p>
+                                            <div class="arrivals__card__star">
+                                                   <img src="./images/Vector.svg" alt="img">
+                                         <img src="./images/Vector.svg" alt="img">
+                                               <img src="./images/Vector.svg" alt="img">
+                                                <img src="./images/Vector.svg" alt="img">
+                                            <img src="./images/Vector.svg" alt="img">
+                                            </div>
+                                        </div>
+                                        <p class="arrivals__card__auther">Al Karam</p>
+
+                                        <p class="arrivals__card__costumer">(4.1k) Customer Reviews</p>
+                                    </div>
+                                    <div class="arrivals__card__footer">
+                                        <p class="arrivals__card__footerText">$95.50</p>
+                                        <p class="arrivals__card__footerSold">Almost Sold Out</p>
+                                    </div>
+                                </div>
+
+                                <div class="arrivals__collect__card">
+                                    <div class="arrivals__card__header">
+                                        <img src="./images/men-img-4.png" alt="">
+                                    </div>
+                                    <div class="arrivals__card__body">
+                                        <div class="arrivals__card__bodyBox">
+                                            <p>VGR V-071</p>
+                                            <div class="arrivals__card__star">
+                                                 <img src="./images/Vector.svg" alt="img">
+                                         <img src="./images/Vector.svg" alt="img">
+                                               <img src="./images/Vector.svg" alt="img">
+                                                <img src="./images/Vector.svg" alt="img">
+                                            <img src="./images/Vector.svg" alt="img">
+                                            </div>
+                                        </div>
+                                        <p class="arrivals__card__auther">Al Karam</p>
+
+                                        <p class="arrivals__card__costumer">(4.1k) Customer Reviews</p>
+                                    </div>
+                                    <div class="arrivals__card__footer">
+                                        <p class="arrivals__card__footerText">$95.50</p>
+                                        <p class="arrivals__card__footerSold">Almost Sold Out</p>
+                                    </div>
+                                </div>
+
+                                <div class="arrivals__collect__card">
+                                    <div class="arrivals__card__header">
+                                        <img src="./images/arivals.png" alt="">
+                                    </div>
+                                    <div class="arrivals__card__body">
+                                        <div class="arrivals__card__bodyBox">
+                                            <p>K-13 iOS</p>
+                                            <div class="arrivals__card__star">
+                                                  <img src="./images/Vector.svg" alt="img">
+                                         <img src="./images/Vector.svg" alt="img">
+                                               <img src="./images/Vector.svg" alt="img">
+                                                <img src="./images/Vector.svg" alt="img">
+                                            <img src="./images/Vector.svg" alt="img">
+                                            </div>
+                                        </div>
+                                        <p class="arrivals__card__auther">Al Karam</p>
+
+                                        <p class="arrivals__card__costumer">(4.1k) Customer Reviews</p>
+                                    </div>
+                                    <div class="arrivals__card__footer">
+                                        <p class="arrivals__card__footerText">$95.50</p>
+                                        <p class="arrivals__card__footerSold">Almost Sold Out</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="discount__deals fashion" data-pageTwo="5">
+                                <div class="arrivals__collect__card">
+                                    <div class="arrivals__card__header">
+                                        <img src="./images/arivals3.png" alt="">
+                                    </div>
+                                    <div class="arrivals__card__body">
+                                        <div class="arrivals__card__bodyBox">
+                                            <p>15L Cooler Bag</p>
+                                            <div class="arrivals__card__star">
+                                                     <img src="./images/Vector.svg" alt="img">
+                                         <img src="./images/Vector.svg" alt="img">
+                                               <img src="./images/Vector.svg" alt="img">
+                                                <img src="./images/Vector.svg" alt="img">
+                                            <img src="./images/Vector.svg" alt="img">
+                                            </div>
+                                        </div>
+                                        <p class="arrivals__card__auther">Al Karam</p>
+
+                                        <p class="arrivals__card__costumer">(4.1k) Customer Reviews</p>
+                                    </div>
+                                    <div class="arrivals__card__footer">
+                                        <p class="arrivals__card__footerText">$95.50</p>
+                                        <p class="arrivals__card__footerSold">Almost Sold Out</p>
+                                    </div>
+                                </div>
+
+                                <div class="arrivals__collect__card">
+                                    <div class="arrivals__card__header">
+                                        <img src="./images/arivals2.png" alt="">
+                                    </div>
+                                    <div class="arrivals__card__body">
+                                        <div class="arrivals__card__bodyBox">
+                                            <p>Redmi Note 14</p>
+                                            <div class="arrivals__card__star">
+                                          <img src="./images/Vector.svg" alt="img">
+                                         <img src="./images/Vector.svg" alt="img">
+                                               <img src="./images/Vector.svg" alt="img">
+                                                <img src="./images/Vector.svg" alt="img">
+                                            <img src="./images/Vector.svg" alt="img">
+                                            </div>
+                                        </div>
+                                        <p class="arrivals__card__auther">Al Karam</p>
+
+                                        <p class="arrivals__card__costumer">(4.1k) Customer Reviews</p>
+                                    </div>
+                                    <div class="arrivals__card__footer">
+                                        <p class="arrivals__card__footerText">$95.50</p>
+                                        <p class="arrivals__card__footerSold">Almost Sold Out</p>
+                                    </div>
+                                </div>
+
+                                <div class="arrivals__collect__card">
+                                    <div class="arrivals__card__header">
+                                        <img src="./images/arivals5.png" alt="">
+                                    </div>
+                                    <div class="arrivals__card__body">
+                                        <div class="arrivals__card__bodyBox">
+                                            <p>Full Sweater</p>
+                                            <div class="arrivals__card__star">
+                               <img src="./images/Vector.svg" alt="img">
+                                         <img src="./images/Vector.svg" alt="img">
+                                               <img src="./images/Vector.svg" alt="img">
+                                                <img src="./images/Vector.svg" alt="img">
+                                            <img src="./images/Vector.svg" alt="img">
+                                            </div>
+                                        </div>
+                                        <p class="arrivals__card__auther">Al Karam</p>
+
+                                        <p class="arrivals__card__costumer">(4.1k) Customer Reviews</p>
+                                    </div>
+                                    <div class="arrivals__card__footer">
+                                        <p class="arrivals__card__footerText">$95.50</p>
+                                        <p class="arrivals__card__footerSold">Almost Sold Out</p>
+                                    </div>
+                                </div>
+
+                                <div class="arrivals__collect__card">
+                                    <div class="arrivals__card__header">
+                                        <img src="./images/arivasl.png" alt="">
+                                    </div>
+                                    <div class="arrivals__card__body">
+                                        <div class="arrivals__card__bodyBox">
+                                            <p>Fire cam EM102</p>
+                                            <div class="arrivals__card__star">
+                                        <img src="./images/Vector.svg" alt="img">
+                                         <img src="./images/Vector.svg" alt="img">
+                                               <img src="./images/Vector.svg" alt="img">
+                                                <img src="./images/Vector.svg" alt="img">
+                                            <img src="./images/Vector.svg" alt="img">
+                                            </div>
+                                        </div>
+                                        <p class="arrivals__card__auther">Al Karam</p>
+
+                                        <p class="arrivals__card__costumer">(4.1k) Customer Reviews</p>
+                                    </div>
+                                    <div class="arrivals__card__footer">
+                                        <p class="arrivals__card__footerText">$95.50</p>
+                                        <p class="arrivals__card__footerSold">Almost Sold Out</p>
+                                    </div>
+                                </div>
+
+                                <div class="arrivals__collect__card">
+                                    <div class="arrivals__card__header">
+                                        <img src="./images/arivals5.png" alt="">
+                                    </div>
+                                    <div class="arrivals__card__body">
+                                        <div class="arrivals__card__bodyBox">
+                                            <p>Zifrind Rgb</p>
+                                            <div class="arrivals__card__star">
+                                                     <img src="./images/Vector.svg" alt="img">
+                                         <img src="./images/Vector.svg" alt="img">
+                                               <img src="./images/Vector.svg" alt="img">
+                                                <img src="./images/Vector.svg" alt="img">
+                                            <img src="./images/Vector.svg" alt="img">
+                                            </div>
+                                        </div>
+                                        <p class="arrivals__card__auther">Al Karam</p>
+
+                                        <p class="arrivals__card__costumer">(4.1k) Customer Reviews</p>
+                                    </div>
+                                    <div class="arrivals__card__footer">
+                                        <p class="arrivals__card__footerText">$95.50</p>
+                                        <p class="arrivals__card__footerSold">Almost Sold Out</p>
+                                    </div>
+                                </div>
+
+                                <div class="arrivals__collect__card">
+                                    <div class="arrivals__card__header">
+                                        <img src="./images/arivals1.png" alt="">
+                                    </div>
+                                    <div class="arrivals__card__body">
+                                        <div class="arrivals__card__bodyBox">
+                                            <p>HP DHS-2111S</p>
+                                            <div class="arrivals__card__star">
+                                             <img src="./images/Vector.svg" alt="img">
+                                         <img src="./images/Vector.svg" alt="img">
+                                               <img src="./images/Vector.svg" alt="img">
+                                                <img src="./images/Vector.svg" alt="img">
+                                            <img src="./images/Vector.svg" alt="img">
+                                            </div>
+                                        </div>
+                                        <p class="arrivals__card__auther">Al Karam</p>
+
+                                        <p class="arrivals__card__costumer">(4.1k) Customer Reviews</p>
+                                    </div>
+                                    <div class="arrivals__card__footer">
+                                        <p class="arrivals__card__footerText">$95.50</p>
+                                        <p class="arrivals__card__footerSold">Almost Sold Out</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button class="arrivals__viewBtn">View More</button>
+                    </div>
+                </section>
+
+
+
+                <!-- ===== Women Collection ==== -->
+                <section class="Women__collection">
+                    <div class="women__img">
+                        <img src="./images/mig.png" alt="">
+                    </div>
+                    <div class="women__data">
+                        <p class="woman__subtitle">Women Collection</p>
+                        <h1 class="women__title">Peaky Blinders</h1>
+                        <p class="women__discription">DESCRIPTION</p>
+
+                        <p class="women__textInfo">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Scelerisque
+                            duis
+                            ultrices sollicitudin aliquam sem. Scelerisque duis ultrices sollicitudin. Lorem ipsum dolor
+                            sit
+                            amet, consectetur adipiscing elit. Scelerisque duis.
+                        </p>
+                        <div class="women__size">
+                            <p class="women__sizeText">Size:</p>
+                            <button class="women__SizeBtn">M</button>
+                        </div>
+                        <h3 class="women__money">$100.00</h3>
+                        <button class="women__shopBtn">Buy Now</button>
+                    </div>
+                </section>
+
+                <!-- ===== advantages__section ===== -->
+                  <section class="advantages">
+                    <div class="adventages__container">
+                        <div class="advantages__box">
+                            <img src="./images/mig1.png" alt="icon">
+                            <div class="advantages__box__item">
+                                <h3>High Quality</h3>
+                                <p>crafted from top materials</p>
+                            </div>
+                        </div>
+
+                        <div class="advantages__box">
+                            <img src="./images/mig2.png" alt="icon">
+                            <div class="advantages__box__item">
+                                <h3>High Quality</h3>
+                                <p>crafted from top materials</p>
+                            </div>
+                        </div>
+
+                        <div class="advantages__box">
+                            <img src="./images/mig3.png" alt="icon">
+                            <div class="advantages__box__item">
+                                <h3>High Quality</h3>
+                                <p>crafted from top materials</p>
+                            </div>
+                        </div>
+
+                        <div class="advantages__box">
+                            <img src="./images/mig5.png" alt="icon">
+                            <div class="advantages__box__item">
+                                <h3>High Quality</h3>
+                                <p>crafted from top materials</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ======= follow us ======== -->
+              <section class="followUs">
+                    <h1 class="followUS__title">Follow Us On Instagram</h1>
+                    <p class="followUs__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Scelerisque duis
+                        ultrices
+                        sollicitudin aliquam sem. Scelerisque duis ultrices sollicitudin
+                    </p>
+                    <div class="followUS__container" id="followUS__container">
+                        <img src="./images/rip1.png" alt="Image 2">
+                  <img src="./images/rip2.png" alt="Image 2">
+                       <img src="./images/rip3.png" alt="Image 2">
+                  <img src="./images/rip4.png" alt="Image 2">
+                       <img src="./images/rip5.png" alt="Image 2">
+                  <img src="./images/rip6.png" alt="Image 2">
+                           <img src="./images/rip7.png" alt="Image 2">
+                    </div>
+                </section>
+
+                <!-- ======== customer ======== -->
+                <section class="customer container">
+                    <div class="customer__container">
+                        <h1 class="customer__title">This Is What Our Customers Say</h1>
+                        <p class="customer__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Scelerisque
+                            duis
+                        </p>
+
+                        <div class="customer__carusel">
+                            <div class="customer__slide active">
+                                <div class="cutomer__slide__img">
+                                    <img src="./images/jk.png" alt="" style="height: 100%;">
+                                </div>
+                                <div class="customer__slide__box">
+                                    <p class="customer__slide__text">"You won't regret it. I would like to personally
+                                        thank
+                                        you
+                                        for your outstanding product.
+                                        Absolutely wonderful!"
+                                    </p>
+                                    <div class="customer__stars">
+                                      <img src="./images/Vector.svg" alt="img">
+                                                <img src="./images/Vector.svg" alt="img">
+                                                  <img src="./images/Vector.svg" alt="img">
+                                                 <img src="./images/Vector.svg" alt="img">
+                                                  <img src="./images/Vector.svg" alt="img">
+                                    </div>
+                                    <div class="cutomer__slide__footer">
+                                        <h1>James K.</h1>
+                                        <p>Traveler</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="customer__slide ">
+                                <div class="cutomer__slide__img">
+                                    <img src="./images/jk1.png" alt="">
+                                </div>
+                                <div class="customer__slide__box">
+                                    <p class="customer__slide__text">"You won't regret it. I would like to personally
+                                        thank
+                                        you
+                                        for your outstanding product.
+                                        Absolutely wonderful!"
+                                    </p>
+                                    <div class="customer__stars">
+                                      <img src="./images/Vector.svg" alt="img">
+                                                <img src="./images/Vector.svg" alt="img">
+                                                  <img src="./images/Vector.svg" alt="img">
+                                                 <img src="./images/Vector.svg" alt="img">
+                                                  <img src="./images/Vector.svg" alt="img">
+                                    </div>
+                                    <div class="cutomer__slide__footer">
+                                        <h1>James K.</h1>
+                                        <p>Traveler</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="customer__slide">
+                                <div class="cutomer__slide__img">
+                                    <img src="./images/jk1.png" alt="">
+                                </div>
+                                <div class="customer__slide__box">
+                                    <p class="customer__slide__text">"You won't regret it. I would like to personally
+                                        thank
+                                        you
+                                        for your outstanding product.
+                                        Absolutely wonderful!"
+                                    </p>
+                                    <div class="customer__stars">
+                                     <img src="./images/Vector.svg" alt="img">
+                                                <img src="./images/Vector.svg" alt="img">
+                                                  <img src="./images/Vector.svg" alt="img">
+                                                 <img src="./images/Vector.svg" alt="img">
+                                                  <img src="./images/Vector.svg" alt="img">
+                                    </div>
+                                    <div class="cutomer__slide__footer">
+                                        <h1>James K.</h1>
+                                        <p>Traveler</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="customer__carusel__btn">
+                            <button class="customer__prevBtn" id="slidesBtn" onclick="currentSlide(-1)"><i
+                                    class="ri-arrow-left-wide-fill"></i></button>
+                            <button class="customer__nextBtn" id="slidesBtn" onclick="currentSlide(1)"><i
+                                    class="ri-arrow-right-wide-fill"></i></button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ======= subscripe =========-->
+                <section class="subscripe">
+                    <div class="subscripe__container">
+                        <div class="subscripe__img">
+                            <img src="./images/sup.png" alt="">
+                        </div>
+                        <div class="subscripe__data">
+                            <h1 class="subscripe__title">Subscribe To Our Newsletter</h1>
+                            <p class="subscripe__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                                Scelerisque
+                                duis
+                                ultrices sollicitudin aliquam sem. Scelerisque duis
+                            </p>
+                            <input type="text" placeholder="michael@ymail.com" class="subscripe__input">
+                            <button class="subscripe__btn">Subscribe Now</button>
+                        </div>
+                        <div class="subscripe__img">
+                            <img src="./images/sup1.png" alt="">
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+
+            <div class="shopping page" data-page="2">
+
+<section class="shop">
+    <h1 class="shop__title">Fashion</h1>
+    <p class="shop__text__nav">Home > Fashion</p>
+
+    <div class="shop__container">
+        <div class="shop__filter">
+            <h1 class="shop__filter__text">Filters</h1>
+
+            <div class="shop__filter__grid">
+                <div class="shop__filter__size">
+                    <p class="size__text">Size</p>
+                    <div class="size__btn__group">
+                        <button class="size__btn" data-size="S">S</button>
+                        <button class="size__btn" data-size="M">M</button>
+                        <button class="size__btn" data-size="L">L</button>
+                        <button class="size__btn" data-size="XL">XL</button>
+                        <button class="size__btn" data-size="all">All</button> <!-- Barcha o'lchamlar uchun -->
+                    </div>
+                </div>
+
+                <div class="shop__filter__color">
+                    <p class="color__text">Colors</p>
+                    <div class="colors__group">
+                        <div class="color__filter" style="background: #FF6C6C;" data-color="red" title="Red"></div>
+                        <div class="color__filter" style="background: #FF7629;" data-color="orange" title="Orange"></div>
+                        <div class="color__filter" style="background: #FFF06C;" data-color="yellow" title="Yellow"></div>
+                        <div class="color__filter" style="background: #9BFF6C;" data-color="green" title="Green"></div>
+                        <div class="color__filter" style="background: #6CFF9E;" data-color="lightgreen" title="Lightgreen"></div>
+                        <div class="color__filter" style="background: #6CFFDC;" data-color="cyan" title="Cyan"></div>
+                        <div class="color__filter" style="background: #6CB9FF;" data-color="lightblue" title="Lightblue"></div>
+                        <div class="color__filter" style="background: #6CF6FF;" data-color="skyblue" title="Skyblue"></div>
+                        <div class="color__filter" style="background: #6CA7FF;" data-color="blue" title="Blue"></div>
+                        <div class="color__filter" style="background: #6C7BFF;" data-color="darkblue" title="Darkblue"></div>
+                        <div class="color__filter" style="background: #8A6CFF;" data-color="purple" title="Purple"></div>
+                        <div class="color__filter" style="background: #B66CFF;" data-color="violet" title="Violet"></div>
+                        <div class="color__filter" style="background: #FC6CFF;" data-color="pink" title="Pink"></div>
+                        <div class="color__filter" style="background: #000000;" data-color="black" title="Black"></div>
+                        <div class="color__filter" style="background: #FFFFFF;" data-color="white" title="White"></div>
+                        <div class="color__filter" style="background: #836953;" data-color="brown" title="Brown"></div>
+                        <div class="color__filter" data-color="all" style="border: 1px solid #000; width: 20px; height: 20px; display: inline-block; cursor: pointer;" title="All Colors">All</div>
+                    </div>
+                </div>
+
+                <div class="shop__fliter__prices">
+                    <p class="prices__text">Prices</p>
+                    <div class="prices__group">
+                        <p class="price__filter" data-price="0-50">\$0-\$50</p>
+                        <p class="price__filter" data-price="50-100">\$50-\$100</p>
+                        <p class="price__filter" data-price="100-150">\$100-\$150</p>
+                        <p class="price__filter" data-price="150-200">\$150-\$200</p>
+                        <p class="price__filter" data-price="all" style="cursor:pointer;">All Prices</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="shop__selling">
+            <h1 class="selling__logo">Best selling</h1>
+            <div class="shop__selling__body">
+                <div class="selling__body__box" data-color="red" data-price="8" data-size="S">
+                    <div class="selling__body__img">
+                        <img src="./images/shop.png" alt="">
+                    </div>
+                    <p class="selling__box__title"><span class="brand__tag">Brand A:</span> Rounded Red Hat</p>
+                    <p class="selling__box__money">\$8.00</p>
+                </div>
+
+                <div class="selling__body__box" data-color="blue" data-price="106" data-size="M">
+                    <div class="selling__body__img">
+                        <img src="./images/shop1.png" alt="">
+                    </div>
+                    <p class="selling__box__title"><span class="brand__tag">Brand B:</span> Long-sleeve Coat</p>
+                    <p class="selling__box__money">\$106.00</p>
+                </div>
+
+                <div class="selling__body__box" data-color="green" data-price="25" data-size="L">
+                    <div class="selling__body__img">
+                        <img src="./images/shop2.png" alt="">
+                    </div>
+                    <p class="selling__box__title"><span class="brand__tag">Brand C:</span> Boxy Denim Hat</p>
+                    <p class="selling__box__money">\$25.00</p>
+                </div>
+
+                <div class="selling__body__box" data-color="blue" data-price="25" data-size="S">
+                    <div class="selling__body__img">
+                        <img src="./images/shop3.png" alt="">
+                    </div>
+                    <p class="selling__box__title"><span class="brand__tag">Brand D:</span> Linen Plain Top</p>
+                    <p class="selling__box__money">\$25.00</p>
+                </div>
+
+                <div class="selling__body__box" data-color="green" data-price="11" data-size="XL">
+                    <div class="selling__body__img">
+                        <img src="./images/shop4.png" alt="">
+                    </div>
+                    <p class="selling__box__title"><span class="brand__tag">Brand E:</span> Oversized T-shirt</p>
+                    <p class="selling__box__money">\$11.00</p>
+                </div>
+
+                <div class="selling__body__box" data-color="pink" data-price="18" data-size="M">
+                    <div class="selling__body__img">
+                        <img src="./images/shop5.png" alt="">
+                    </div>
+                    <p class="selling__box__title"><span class="brand__tag">Brand F:</span> Polarised Sunglasses</p>
+                    <p class="selling__box__money">\$18.00</p>
+                </div>
+
+                <div class="selling__body__box" data-color="black" data-price="22" data-size="L">
+                    <div class="selling__body__img">
+                        <img src="./images/shop6.png" alt="">
+                    </div>
+                    <p class="selling__box__title"><span class="brand__tag">Brand G:</span> Rockstar Jacket</p>
+                    <p class="selling__box__money">\$22.00</p>
+                </div>
+
+                <div class="selling__body__box" data-color="pink" data-price="20" data-size="M">
+                    <div class="selling__body__img">
+                        <img src="./images/shop7.png" alt="">
+                    </div>
+                    <p class="selling__box__title"><span class="brand__tag">Brand H:</span> Dotted Black Dress</p>
+                    <p class="selling__box__money">\$20.00</p>
+                </div>
+
+                <div class="selling__body__box" data-color="red" data-price="8" data-size="S">
+                    <div class="selling__body__img">
+                        <img src="./images/shop8.png" alt="">
+                    </div>
+                    <p class="selling__box__title"><span class="brand__tag">Brand I:</span> Rounded Red Hat</p>
+                    <p class="selling__box__money">\$8.00</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+```
+
+
+
+
+
+
+
+
+                <!-- ===== Women Collection ==== -->
+                <section class="Women__collection">
+                    <div class="women__img">
+                        <img src="./images/mig.png" alt="">
+                    </div>
+                    <div class="women__data">
+                        <p class="woman__subtitle">Women Collection</p>
+                        <h1 class="women__title">Peaky Blinders</h1>
+                        <p class="women__discription">DESCRIPTION</p>
+
+                        <p class="women__textInfo">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Scelerisque
+                            duis
+                            ultrices sollicitudin aliquam sem. Scelerisque duis ultrices sollicitudin. Lorem ipsum dolor
+                            sit
+                            amet, consectetur adipiscing elit. Scelerisque duis.
+                        </p>
+                        <div class="women__size">
+                            <p class="women__sizeText">Size:</p>
+                            <button class="women__SizeBtn">M</button>
+                        </div>
+                        <h3 class="women__money">$100.00</h3>
+                        <button class="women__shopBtn">Buy Now</button>
+                    </div>
+                </section>
+
+                <!-- ===== advantages__section ===== -->
+     <section class="advantages">
+                    <div class="adventages__container">
+                        <div class="advantages__box">
+                            <img src="./images/mig1.png" alt="icon">
+                            <div class="advantages__box__item">
+                                <h3>High Quality</h3>
+                                <p>crafted from top materials</p>
+                            </div>
+                        </div>
+
+                        <div class="advantages__box">
+                            <img src="./images/mig2.png" alt="icon">
+                            <div class="advantages__box__item">
+                                <h3>High Quality</h3>
+                                <p>crafted from top materials</p>
+                            </div>
+                        </div>
+
+                        <div class="advantages__box">
+                            <img src="./images/mig3.png" alt="icon">
+                            <div class="advantages__box__item">
+                                <h3>High Quality</h3>
+                                <p>crafted from top materials</p>
+                            </div>
+                        </div>
+
+                        <div class="advantages__box">
+                            <img src="./images/mig5.png" alt="icon">
+                            <div class="advantages__box__item">
+                                <h3>High Quality</h3>
+                                <p>crafted from top materials</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ======= follow us ======== -->
+           <section class="followUs">
+                    <h1 class="followUS__title">Follow Us On Instagram</h1>
+                    <p class="followUs__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Scelerisque duis
+                        ultrices
+                        sollicitudin aliquam sem. Scelerisque duis ultrices sollicitudin
+                    </p>
+                    <div class="followUS__container" id="followUS__container">
+                        <img src="./images/rip1.png" alt="Image 2">
+                  <img src="./images/rip2.png" alt="Image 2">
+                       <img src="./images/rip3.png" alt="Image 2">
+                  <img src="./images/rip4.png" alt="Image 2">
+                       <img src="./images/rip5.png" alt="Image 2">
+                  <img src="./images/rip6.png" alt="Image 2">
+                           <img src="./images/rip7.png" alt="Image 2">
+                    </div>
+                </section>
+
+                <!-- ======== customer ======== -->
+                  <section class="customer container">
+                    <div class="customer__container">
+                        <h1 class="customer__title">This Is What Our Customers Say</h1>
+                        <p class="customer__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Scelerisque
+                            duis
+                        </p>
+
+                        <div class="customer__carusel">
+                            <div class="customer__slide active">
+                                <div class="cutomer__slide__img">
+                                    <img src="./images/jk.png" alt="" style="height: 100%;">
+                                </div>
+                                <div class="customer__slide__box">
+                                    <p class="customer__slide__text">"You won't regret it. I would like to personally
+                                        thank
+                                        you
+                                        for your outstanding product.
+                                        Absolutely wonderful!"
+                                    </p>
+                                    <div class="customer__stars">
+                                        <img src="./images/Vector.svg" alt="">
+                                        <img src="./images/Vector.svg" alt="">
+                                        <img src="./images/Vector.svg" alt="">
+                                        <img src="./images/Vector.svg" alt="">
+                                        <img src="./images/Vector.svg" alt="">
+                                    </div>
+                                    <div class="cutomer__slide__footer">
+                                        <h1>James K.</h1>
+                                        <p>Traveler</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="customer__slide ">
+                                <div class="cutomer__slide__img">
+                                    <img src="./images/jk1.png" alt="">
+                                </div>
+                                <div class="customer__slide__box">
+                                    <p class="customer__slide__text">"You won't regret it. I would like to personally
+                                        thank
+                                        you
+                                        for your outstanding product.
+                                        Absolutely wonderful!"
+                                    </p>
+                                    <div class="customer__stars">
+                                       <img src="./images/Vector.svg" alt="">
+                                        <img src="./images/Vector.svg" alt="">
+                                        <img src="./images/Vector.svg" alt="">
+                                        <img src="./images/Vector.svg" alt="">
+                                        <img src="./images/Vector.svg" alt="">
+                                    </div>
+                                    <div class="cutomer__slide__footer">
+                                        <h1>James K.</h1>
+                                        <p>Traveler</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="customer__slide">
+                                <div class="cutomer__slide__img">
+                                    <img src="./images/jk1.png" alt="">
+                                </div>
+                                <div class="customer__slide__box">
+                                    <p class="customer__slide__text">"You won't regret it. I would like to personally
+                                        thank
+                                        you
+                                        for your outstanding product.
+                                        Absolutely wonderful!"
+                                    </p>
+                                    <div class="customer__stars">
+                                          <img src="./images/Vector.svg" alt="">
+                                        <img src="./images/Vector.svg" alt="">
+                                        <img src="./images/Vector.svg" alt="">
+                                        <img src="./images/Vector.svg" alt="">
+                                        <img src="./images/Vector.svg" alt="">
+                                    </div>
+                                    <div class="cutomer__slide__footer">
+                                        <h1>James K.</h1>
+                                        <p>Traveler</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="customer__carusel__btn">
+                            <button class="customer__prevBtn" id="slidesBtn" onclick="currentSlide(-1)"><i
+                                    class="ri-arrow-left-wide-fill"></i></button>
+                            <button class="customer__nextBtn" id="slidesBtn" onclick="currentSlide(1)"><i
+                                    class="ri-arrow-right-wide-fill"></i></button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ======= subscripe =========-->
+                <section class="subscripe">
+                    <div class="subscripe__container">
+                        <div class="subscripe__img">
+                            <img src="./images/sup.png" alt="">
+                        </div>
+                        <div class="subscripe__data">
+                            <h1 class="subscripe__title">Subscribe To Our Newsletter</h1>
+                            <p class="subscripe__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                                Scelerisque
+                                duis
+                                ultrices sollicitudin aliquam sem. Scelerisque duis
+                            </p>
+                            <input type="text" placeholder="michael@ymail.com" class="subscripe__input">
+                            <button class="subscripe__btn">Subscribe Now</button>
+                        </div>
+                        <div class="subscripe__img">
+                            <img src="./images/sup1.png" alt="">
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <div class="products page" data-page="3">
+                <section class="products">
+                    <div class="products__container">
+                        <div class="products__imges">
+                            <div class="products__img__collect">
+                                <div class="products__item" data-img data-tab="1">
+                                    <img src="./images/rp2.png" alt="img">
+                                </div>
+                                <div class="products__item imgActive" data-img data-tab="2">
+                                    <img src="./images/rp3.png" alt="img">
+                                </div>
+                                <div class="products__item" data-img data-tab="3">
+                                     <img src="./images/rp4.png" alt="img">
+                                </div>
+                                <div class="products__item" data-img data-tab="4">
+                                    <img src="./images/rp5.png" alt="img">
+                                </div>
+                                <div class="products__item" data-img data-tab="5">
+                                     <img src="./images/rp6.png" alt="img">
+                                </div>
+                                <div class="products__item" data-img data-tab="6">
+                               <img src="./images/rp7.png" alt="img">
+                                </div>
+                                <div class="products__item" data-img data-tab="7">
+                                   <img src="./images/rp8.png" alt="img">
+                                </div>
+                            </div>
+                            <div class="products__img__main">
+                                <img class="imgPage " src="./images/rp2.png" alt="img" data-filter="1">
+                                <img class="imgPage imgActive" src="./images/rp1.png" alt="img"
+                                    data-filter="2">
+                                <img class="imgPage" src="./images/rp4.png" alt="img" data-filter="3">
+                                <img class="imgPage" src="./images/rp5.png" alt="img" data-filter="4">
+                                <img class="imgPage" src="./images/rp6.png" alt="img" data-filter="5">
+                                <img class="imgPage" src="./images/rp7.png" alt="img" data-filter="6">
+                                <img class="imgPage" src="./images/rp8.png" alt="img" data-filter="7">
+                            </div>
+                        </div>
+                        <div class="products__data">
+                            <div class="products__data__logo">Fasco</div>
+                            <div class="products__evaluate">
+                                <h1 class="products__evaluate__text">Denim Jacket</h1>
+                                <div class="products__evaluate__star">
+                                    <i class="ri-star-line"></i>
+                                </div>
+                            </div>
+                            <div class="productss__star">
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-line"></i>
+                                <p class="products__star__number">(3)</p>
+                            </div>
+                            <div class="products__money">
+                                <p class="products__money__text">$39.00</p>
+                                <p class="products__money__subtext">$59.00</p>
+                                <button class="products__money__btn">Save <span>33%</span></button>
+                            </div>
+                            <div class="products__view">
+                                <i class="ri-eye-line"></i>
+                                <p class="products__view__text">24 people are viewing this right now</p>
+                            </div>
+                            <div class="products__discount">
+                                <p class="products__discount__text">Hurry up! Sale ends in:</p>
+                                <p class="products__discount__time"></p>
+                            </div>
+                            <div class="products__stock">
+                                <div class="products__stock__text">Only 9 item(s) left in stock!</div>
+                                <div class="products__stock__item">
+                                    <div class="products__stock__itemBox"></div>
+                                </div>
+                            </div>
+                            <div class="products__sizing">
+                                <p class="products__sizing__text">Size: M</p>
+
+                                <div class="products__sizing__main">
+                                    <button class="products__sizing__btn active">M</button>
+                                    <button class="products__sizing__btn">L</button>
+                                    <button class="products__sizing__btn">XL</button>
+                                    <button class="products__sizing__btn">XXL</button>
+                                </div>
+                            </div>
+                            <div class="products__colors">
+                                <p class="products__color__text">Color: Blue</p>
+
+                                <div class="products__colors__main">
+                                    <button class="products__colors__box active" data-color="blue"></button>
+                                    <button class="products__colors__box" data-color="black"></button>
+                                    <button class="products__colors__box" data-color="pink"></button>
+                                </div>
+                            </div>
+                            <div class="products__quantity">
+                                <p class="products__quantity__text">Quantity</p>
+
+                                <div class="products__quantity__main">
+                                    <div class="products__quantity__box">
+                                        <button id="minus">-</button>
+                                        <p id="number">1</p>
+                                        <button id="plus">+</button>
+                                    </div>
+                                    <button class="products__quantity__item">Add to cart</button>
+                                </div>
+                            </div>
+                            <div class="products__tools">
+                                <div class="products__tools__item">
+                                    <i class="ri-arrow-up-down-line"></i>
+                                    <p>Compare</p>
+
+                                </div>
+                                <div class="products__tools__item">
+                                    <i class="ri-question-line"></i>
+                                    <p>Ask a question</p>
+                                </div>
+                                <div class="products__tools__item">
+                                    <i class="ri-stackshare-line"></i>
+                                    <p>Share</p>
+                                </div>
+                            </div>
+                            <div class="products__info">
+                                <div class="products__info__item">
+                                    <img src="./images/ic1.png" alt="icon">
+                                    <p>Estimated Delivery:</p>
+                                    <span>Jul 30 - Aug 03</span>
+                                </div>
+                                <div class="products__info__item">
+                                    <img src="./images/ic2.png" alt="icon">
+                                    <p>Free Shipping & Returns:</p>
+                                    <span>On all orders over $75</span>
+                                </div>
+                            </div>
+                            <div class="products__company">
+                                <img src="./images/Cards.png" alt="img">
+                                <p class="products__company__text">Guarantee safe & secure checkout</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ===== Women Collection ==== -->
+                <section class="Women__collection">
+                    <div class="women__img">
+                        <img src="./images/mig.png" alt="">
+                    </div>
+                    <div class="women__data">
+                        <p class="woman__subtitle">Women Collection</p>
+                        <h1 class="women__title">Peaky Blinders</h1>
+                        <p class="women__discription">DESCRIPTION</p>
+
+                        <p class="women__textInfo">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Scelerisque
+                            duis
+                            ultrices sollicitudin aliquam sem. Scelerisque duis ultrices sollicitudin. Lorem ipsum dolor
+                            sit
+                            amet, consectetur adipiscing elit. Scelerisque duis.
+                        </p>
+                        <div class="women__size">
+                            <p class="women__sizeText">Size:</p>
+                            <button class="women__SizeBtn">M</button>
+                        </div>
+                        <h3 class="women__money">$100.00</h3>
+                        <button class="women__shopBtn">Buy Now</button>
+                    </div>
+                </section>
+
+                <!-- ===== MONTHLY DEALS === -->
+                <section class="monthly__deals">
+                    <div class="monthly__container">
+                        <div class="monthly__data">
+                            <h1 class="monthly__title">Deals Of The Month</h1>
+                            <p class="monthly__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                                Scelerisque
+                                duis
+                                ultrices sollicitudin aliquam sem. Scelerisque duis ultrices sollicitudin
+                            </p>
+                            <button class="monthly__shopbtn">Buy Now</button>
+
+                            <div class="monthly__time">
+                                <p class="monthly__time__title">Hurry, Before It’s Too Late!</p>
+                                <div class="monthly__time__data">
+                                    <div class="monthly__time__dataItem">
+                                        <div class="monthly__time__box" id="day"></div>
+                                        <p class="monthly__time__boxText">Days</p>
+                                    </div>
+                                    <div class="monthly__time__dataItem">
+                                        <div class="monthly__time__box" id="hours"></div>
+                                        <p class="monthly__time__boxText">Hr</p>
+                                    </div>
+                                    <div class="monthly__time__dataItem">
+                                        <div class="monthly__time__box" id="minut"></div>
+                                        <p class="monthly__time__boxText">Mins</p>
+                                    </div>
+                                    <div class="monthly__time__dataItem">
+                                        <div class="monthly__time__box" id="second"></div>
+                                        <p class="monthly__time__boxText">Sec</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="monthly__carusel">
+                            <div class="monthly__carusel__control">
+                                <button class="prevBtn"><i class="ri-arrow-left-wide-fill"></i></button>
+                                <button class="nextBtn"><i class="ri-arrow-right-wide-fill"></i></button>
+                            </div>
+                            <div class="cmonthly__carusel__flex">
+
+                                <div class="monthly__carusel__container">
+                                    <div class="slide fede">
+                                        <img src="./images/pop.png" alt="img">
+                                        <div class="slide__box">
+                                            <span class="slide__box__num">01 <span></span> Spring Sale</span>
+                                            <p class="slide__box__text">30% OFF</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="slide fede">
+                                        <img src="./images/pop1.png" alt="img">
+
+                                    </div>
+
+                                    <div class="slide fede">
+                                        <img src="./images/pop1.png" alt="img">
+                                    </div>
+                                </div>
+
+                                <div class="dot__group" style="text-align: start;">
+                                    <span class="dot active">
+                                        <div></div>
+                                    </span>
+                                    <span class="dot">
+                                        <div></div>
+                                    </span>
+                                    <span class="dot">
+                                        <div></div>
+                                    </span>
+                                    <span class="dot">
+                                        <div></div>
+                                    </span>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ======= subscripe =========-->
+                <section class="subscripe">
+                    <div class="subscripe__container">
+                        <div class="subscripe__img">
+                            <img src="./images/sup.png" alt="">
+                        </div>
+                        <div class="subscripe__data">
+                            <h1 class="subscripe__title">Subscribe To Our Newsletter</h1>
+                            <p class="subscripe__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                                Scelerisque
+                                duis
+                                ultrices sollicitudin aliquam sem. Scelerisque duis
+                            </p>
+                            <input type="text" placeholder="michael@ymail.com" class="subscripe__input">
+                            <button class="subscripe__btn">Subscribe Now</button>
+                        </div>
+                        <div class="subscripe__img">
+                            <img src="./images/sup1.png" alt="">
+                        </div>
+                    </div>
+                </section>
+
+
+
+            </div>
+
+            <div class="pages page" data-page="4">
+
+            </div>
+
+            <div class="signin page" data-page="5">
+                <section class="signIn">
+                    <div class="sigin__container">
+                        <div class="signin__img">
+                            <img src="./images/sign.png" alt="">
+                        </div>
+                        <div class="signin__data">
+                            <h1 class="sigin__logo">FASCO</h1>
+
+                            <div class="signin__box">
+                                <p class="signin__text">Sign In To FASCO</p>
+
+                                <div class="signin__reg">
+                                    <button class="signin__reg__btn">
+                                        <img src="./images/gogle.png" alt="" width="20" height="20">
+                                        <p>Sign up with Google</p>
+                                    </button>
+                                    <button class="signin__reg__btn">
+                                        <img src="./images/email.png" alt="" width="20" height="20">
+                                        <p>Sign up with Email</p>
+                                    </button>
+                                </div>
+                                <h3 class="signin__or">
+                                    <div></div> OR <div></div>
+                                </h3>
+
+                                <div class="signIn__form">
+                                    <input class="emailData" type="email" placeholder="Email">
+                                    <input class="passwordData" type="password" placeholder="Password">
+
+                                    <button class="signin__btn">Sign In</button>
+                                    <button class="registrantion__btn">Register Now</button>
+                                </div>
+
+                                <p class="forget__pasvord" data-switcher data-tab="6">Forget Password?</p>
+                            </div>
+
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <div class="signup page" data-page="6">
+                <section class="signUp">
+                    <div class="signup__container">
+                        <div class="signup__img">
+                            <img src="./images/sign1.png" alt="">
+                        </div>
+                        <div class="signup__data">
+                            <h1 class="sigin__logo">FASCO</h1>
+                            <div class="signin__box">
+                                <p class="signin__text">Create Account</p>
+
+                                <div class="signup__reg">
+                                    <button class="signin__reg__btn">
+                                        <img src="./images/gogle.png" alt="" width="20" height="20">
+                                        <p>Sign up with Google</p>
+                                    </button>
+                                    <button class="signin__reg__btn">
+                                        <img src="./images/email.png" alt="" width="20" height="20">
+                                        <p>Sign up with Email</p>
+                                    </button>
+                                </div>
+                                <h3 class="signin__or">
+                                    <div></div> OR <div></div>
+                                </h3>
+
+                                <div class="signup__form">
+                                    <input class="signup__input" id="signinNme" type="text" placeholder="First Name"
+                                        required>
+                                    <input class="signup__input" id="signinLastName" type="text"
+                                        placeholder="Last Name " required>
+                                    <input class="signup__input" id="signinEmail" type="email"
+                                        placeholder="Email Address" required>
+                                    <input class="signup__input" id="signinNumber" type="number"
+                                        placeholder="Phone Number" required>
+                                    <input class="signup__input" id="signinPasword" type="password"
+                                        placeholder="Password" required>
+                                    <input class="signup__input" id="signinConfirPasword" type="password"
+                                        placeholder="Confirm Password" required>
+                                </div>
+
+                                <div class="signup__btns">
+                                    <button class="signup__btn" id="signupBtn">Create Account</button>
+                                </div>
+
+                                <p class="account__login">Already have an account? <a href="#">Login</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <div class="shopping__container">
+                <div class="shopping__card">
+                    <div class="shopping__header">
+                        <div class="shopping__header__top">
+                            <h1 class="shopping__card__logo">Shopping Cart</h1>
+                            <i class="ri-close-fill" id="shopping--close"></i>
+                        </div>
+                        <p class="shopping__header__text">Buy <b>$122.35 </b>more and get <b>free shipping</b></p>
+                        <div class="shopping__card__box">
+                            <img src="./images/rp3.png" alt="" class="shopping__card__img">
+                            <div>
+                                <p class="shopping__box__text">Denim Jacket</p>
+                                <p class="shopping__box__subtext">Color : Red</p>
+                                <p class="shopping__box__moneytext"></p>
+                                <div class="shopping__btn__group">
+                                    <button id="minus">-</button>
+                                    <p id="number">1</p>
+                                    <button id="plus">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="shopping__body">
+                        <div>
+                            <input type="checkbox" class="shopping__checkbox">
+                        </div>
+                        <p class="shopping__text">For <b>$10.00</b> please wrap the product</p>
+                    </div>
+                    <div class="shopping__footer">
+                        <div class="shopping__footer__top">
+                            <p>Subtotal</p>
+                            <p>$100.00</p>
+                        </div>
+                        <button class="shopping__checkoutbtn">Checkout</button>
+                        <a href="#" class="shopping__href">View Cart</a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="shopCard page" data-page="7">
+                <section class="shopCard">
+                    <div class="shopCard__container">
+                        <h1 class="chopCard__title">Shopping Cart</h1>
+                        <p class="chopCard__text">Home > Your Shopping Cart</p>
+
+                        <div class="shopCard__box">
+                            <div class="shopCard__box__header">
+                                <p class="shopCard__header__text">Product</p>
+                                <p class="shopCard__header__text">Price</p>
+                                <p class="shopCard__header__text">Quantity</p>
+                                <p class="shopCard__header__text">Total</p>
+                            </div>
+
+                            <div class="shopCard__box__body">
+                                <div class="shopCard__body__prod">
+                                    <div>
+                                        <img src="./images/rp1.png" alt="" width="150">
+                                    </div>
+                                    <div class="shopCard__body__prodText">
+                                        <h5>Mini dress with ruffled straps</h5>
+                                        <p>Color : Red</p>
+                                        <p class ="CardRemove">Remove</p>
+                                    </div>
+                                </div>
+                                <p class="shopCard__body__price">$14.90</p>
+                                <div class="shopCard__body__Quantity">
+                                    <div class="products__quantity__main">
+                                        <div class="products__quantity__box">
+                                            <button class="minus">-</button>
+                                            <p class="number">1</p>
+                                            <button class="plus">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <p class="shopCard__body__total">$14.90</p>
+                            </div>
+
+                            <div class="shopCard__box__footer">
+
+                                <div class="shopCard__box__footer__box">
+                                    <div class="shopping__body">
+                                        <div>
+                                            <input type="checkbox" class="shopping__checkbox">
+                                        </div>
+                                        <p class="shopping__text">For <b>$10.00</b> please wrap the product</p>
+                                    </div>
+                                    <div class="shopping__footer">
+                                        <div class="shopping__footer__top">
+                                            <p>Subtotal</p>
+                                            <p>$100.00</p>
+                                        </div>
+                                        <button class="shopping__checkoutbtn">Checkout</button>
+                                        <a href="#" class="shopping__href">View Cart</a>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ======= subscripe =========-->
+                <section class="subscripe">
+                    <div class="subscripe__container">
+                        <div class="subscripe__img">
+                            <img src="./images/sup.png" alt="">
+                        </div>
+                        <div class="subscripe__data">
+                            <h1 class="subscripe__title">Subscribe To Our Newsletter</h1>
+                            <p class="subscripe__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                                Scelerisque
+                                duis
+                                ultrices sollicitudin aliquam sem. Scelerisque duis
+                            </p>
+                            <input type="text" placeholder="michael@ymail.com" class="subscripe__input">
+                            <button class="subscripe__btn">Subscribe Now</button>
+                        </div>
+                        <div class="subscripe__img">
+                            <img src="./images/sup1.png" alt="">
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+
+            <div class="shopCard page" data-page="8">
+                <section class="shopCard">
+                    <div class="shopCard__container">
+                        <h1 class="chopCard__title">Shopping Cart</h1>
+                        <p class="chopCard__text">Home > Your Shopping Cart</p>
+
+                        <div id="card">
+
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ======= subscripe =========-->
+                <section class="subscripe">
+                    <div class="subscripe__container">
+                        <div class="subscripe__img">
+                            <img src="./images/sup.png" alt="">
+                        </div>
+                        <div class="subscripe__data">
+                            <h1 class="subscripe__title">Subscribe To Our Newsletter</h1>
+                            <p class="subscripe__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                                Scelerisque
+                                duis
+                                ultrices sollicitudin aliquam sem. Scelerisque duis
+                            </p>
+                            <input type="text" placeholder="michael@ymail.com" class="subscripe__input">
+                            <button class="subscripe__btn">Subscribe Now</button>
+                        </div>
+                        <div class="subscripe__img">
+                            <img src="./images/sup1.png" alt="">
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <div class="checkout page" data-page="9">
+                <section class="checkout">
+                    <div class="checkout__container">
+                        <h1 class="chekout__title">FASCO Demo Checkout</h1>
+
+                        <div class="chekout__filter">
+                            <form class="chekout__data">
+
+                                <div class="checkout__email__box">
+                                    <div class="checkout__email__top">
+                                        <h2 class="chekout__email__text">Contact</h2>
+                                        <p>
+                                            Have an account? <a href="#">Create Account</a>
+                                        </p>
+                                    </div>
+
+                                    <input type="email" class="checkout__emaolInput" placeholder="Email Address"
+                                        required>
+                                </div>
+
+                                <div class="checkout__delivery__box">
+                                    <h1 class="checkout__delivery__title">Delivery</h1>
+                                    <div class="checkout__delivery__body">
+                                        <div class="checkout__delivery__body__box">
+                                            <input type="text" placeholder="Country / Region" class="delivery__country"
+                                                readonly>
+                                            <div>
+                                                <i id="checkout__delivery__open" class="ri-arrow-down-wide-fill"></i>
+                                            </div>
+                                        </div>
+
+                                        <div class="checkout__delivery__body__data">
+                                            <div class="checkout__delivery__top">
+                                                <input type="text" placeholder="First Name" class="chekout__F_Name">
+                                                <input type="text" placeholder="Last Name" class="chekout__L_Name">
+                                            </div>
+                                            <input type="text" placeholder="Address"
+                                                class="checkout__delivery__top__body">
+                                            <div class="checkout__delivery__bottom">
+                                                <input type="text" placeholder="City" class="chekout__city">
+                                                <input type="number" placeholder="Postal Code" class="chekout__pastal">
+                                            </div>
+                                            <div class="checkout__save__data">
+                                                <input type="checkbox" style="transform: scale(1.2)">
+                                                <p>Save This Info for future</p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="checkout__payment__box">
+                                    <h1 class="checkout__payment__title">Payment</h1>
+
+                                    <div class="checkout__payment__card">
+                                        <input type="text" placeholder="Credit Card"
+                                            class="checkout__payment__cardInput" readonly>
+                                        <div>
+                                            <img src="./images/shop.png" alt="" width="70">
+                                            <i id="checkout__payment__open" class="ri-arrow-down-wide-fill"></i>
+                                        </div>
+                                    </div>
+
+                                    <div class="checkout__payment__data">
+                                        <div class="checkout__payment__dataTop">
+                                            <input type="number" placeholder="Card Number">
+                                            <i class="ri-git-repository-private-fill"></i>
+                                        </div>
+                                        <div class="checkout__payment__dataBody">
+                                            <input type="number" placeholder="Expiration Date "
+                                                class="checkout__payment__dataInput">
+                                            <input type="number" placeholder="Security Code "
+                                                class="checkout__payment__dataInput">
+                                        </div>
+                                        <input type="text" placeholder="Card Holder Name"
+                                            class="checkout__payment__dataBottom">
+                                        <div class="checkout__save__data">
+                                            <input type="checkbox" style="transform: scale(1.2)">
+                                            <p>Save This Info for future</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <button type="submit" class="pay__now">Pay Now</button>
+
+                                <p class="filter__bottom__text">Copyright © 2025 FASCO . All Rights Reseved.</p>
+                            </form>
+
+
+                            <div class="chekout__card">
+                                <div class="chekout__card__box">
+                                    <div class="chekout__card__boxTop">
+                                        <img src="./images/rp3.png" alt="" width="130">
+                                        <div class="chekout__card__topItem">
+                                            <h4>Mini dress with ruffled straps</h4>
+                                            <p>Red</p>
+                                        </div>
+                                        <p class="chekout__card__topMoney">$100.00</p>
+                                    </div>
+                                    <form class="chekout__card__boxBody">
+                                        <input type="text" placeholder="Discount code" class="checkout__discound"
+                                            required>
+                                        <button type="submit" class="checkout__discound__btn">Apply</button>
+                                    </form>
+                                    <div class="chekout__card__boxBottom">
+                                        <div class="chekout__card__boxBottom__text">
+                                            <p class="subtotal">Subtotal</p>
+                                            <p id="subtotal__content">$100.00</p>
+                                        </div>
+                                        <div class="chekout__card__boxBottom__text">
+                                            <p class="shipping">Shipping</p>
+                                            <p id="shipping__content">$40.00</p>
+                                        </div>
+                                        <div class="chekout__card__boxBottom__text">
+                                            <p class="total">Total</p>
+                                            <p id="Total__content">$140.00</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+
+            <div class="logOut page">
+                <section class="logOut">
+                    <div class="logOut__container">
+                        <h1>Log out ?</h1>
+
+                        <div class="logOut__btns">
+                            <button id="noOut">No</button>
+                            <button id="yesOut">Yes , out</button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+        </div>
+
+
+
+
+
+        <!-- ======== footer ========== -->
+        <footer class="footer">
+            <div class="footer__container">
+                <h1 class="footer__logo">FASCO</h1>
+                <ul class="footer__list">
+                    <li class="footer__item"><a href="#">Support Center</a></li>
+                    <li class="footer__item"><a href="#">Invoicing</a></li>
+                    <li class="footer__item"><a href="#">Contract</a></li>
+                    <li class="footer__item"><a href="#">Careers</a></li>
+                    <li class="footer__item"><a href="#">Blog</a></li>
+                    <li class="footer__item"><a href="#">FAQ,s</a></li>
+                </ul>
+            </div>
+            <p>Copyright © 2025 Xpro . All Rights Reseved.</p>
+        </footer>
+
+    </div>
+
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const minusBtn = document.querySelector(".minus");
+    const plusBtn = document.querySelector(".plus");
+    const quantityEl = document.querySelector(".number");
+    const priceEl = document.querySelector(".shopCard__body__price");
+    const totalEl = document.querySelector(".shopCard__body__total");
+    const subtotalEl = document.querySelector(".shopping__footer__top p:last-child");
+    const checkbox = document.querySelector(".shopping__checkbox");
+    const checkoutBtn = document.querySelector(".shopping__checkoutbtn");
+
+    
+    let messageBox = document.getElementById("messageBox");
+    if (!messageBox) {
+      messageBox = document.createElement("div");
+      messageBox.id = "messageBox";
+      messageBox.style.color = "green";
+      messageBox.style.marginTop = "10px";
+      messageBox.style.fontWeight = "bold";
+
+      const footer = document.querySelector(".shopping__footer");
+      footer.appendChild(messageBox);
+    }
+
+    let quantity = parseInt(quantityEl.textContent);
+    const unitPrice = parseFloat(priceEl.textContent.replace("$", ""));
+    const wrapPrice = 10;
+
+    function updateCart() {
+      const productTotal = quantity * unitPrice;
+      totalEl.textContent = `$${productTotal.toFixed(2)}`;
+
+      let subtotal = productTotal;
+      if (checkbox.checked) {
+        subtotal += wrapPrice;
+      }
+      subtotalEl.textContent = `$${subtotal.toFixed(2)}`;
+    }
+
+    plusBtn.addEventListener("click", () => {
+      quantity++;
+      quantityEl.textContent = quantity;
+      updateCart();
+    });
+
+    minusBtn.addEventListener("click", () => {
+      if (quantity > 1) {
+        quantity--;
+        quantityEl.textContent = quantity;
+        updateCart();
+      }
+    });
+
+    checkbox.addEventListener("change", updateCart);
+
+    checkoutBtn.addEventListener("click", () => {
+      messageBox.textContent = "✅ Savatga qo‘shildi!";
+      setTimeout(() => {
+        messageBox.textContent = "";
+      }, 3000);
+    });
+
+    updateCart();
+  });
+
+  
+</script>
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
