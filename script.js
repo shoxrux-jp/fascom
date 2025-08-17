@@ -735,351 +735,75 @@ document.addEventListener("click", function (e) {
 
 
 
-const mens = [
-    {
-        Image: "./images/arivasl.png",
-        name: "Brunello Cucinelli",
-        price: "$95.50"
-    },
-    {
-        Image: "./images/arivals1.png",
-        name: "Long Dress",
-        price: "$95.50"
-    },
-    {
-        Image: "./images/arivals2.png",
-        name: "Full Sweater",
-        price: "$95.50"
-    },
-    {
-        Image: "./images/arivals3.png",
-        name: "Casablanca",
-        price: "$95.50"
-    },
-    {
-        Image: "./images/arivals4.png",
-        name: "Colorful Dress",
-        price: "$95.50"
-    },
-    {
-        Image: "./images/arivals5.png",
-        name: "White Shirt",
-        price: "$95.50"
-    },
-]
+//     // Har bir mahsulot bo‘yicha hisoblaymiz
+//     document.querySelectorAll(".shopCard__box__body").forEach(box => {
+//       const priceEl = box.querySelector(".shopCard__body__price");
+//       const totalEl = box.querySelector(".shopCard__body__total");
+//       const quantityEl = box.querySelector(".textNumber");
 
-let products = [
-    {
-        imgage: "./images/arivasl.png",
-        name: "Shiny Dress",
-        price: "$95.50"
-    },
-    {
-        imgage: "./images/arivals1.png",
-        name: "Long Dress",
-        price: "$95.50"
-    },
-    {
-        imgage: "./images/arivals2.png",
-        name: "Full Sweater",
-        price: "$95.50"
-    },
-    {
-        imgage: "./images/arivals3.png",
-        name: "White Dress",
-        price: "$95.50"
-    },
-    {
-        imgage: "./images/arivals4.png",
-        name: "Colorful Dress",
-        price: "$95.50"
-    },
-    {
-        imgage: "./images/arivals5.png",
-        name: "White Shirt",
-        price: "$95.50"
-    },
-]
+//       const unitPrice = parseFloat(priceEl.textContent.replace("$", ""));
+//       const quantity = parseInt(quantityEl.textContent);
+//       const itemTotal = unitPrice * quantity;
 
-const womens = [
-    {
-        image: "./images/arivals4.png",
-        name: "Dolce & Gabbana",
-        price: "$95.50"
-    },
-    {
-        image: "./images/arivals3.png",
-        name: "Altuzarra",
-        price: "$95.50"
-    },
-    {
-        image: "./images/arivals1.png",
-        name: "Bottega Veneta",
-        price: "$95.50"
-    },
-    {
-        image: "./images/arivasl.png",
-        name: "Miu Miu",
-        price: "$95.50"
-    },
-    {
-        image: "./images/arivals5.png",
-        name: "Prada",
-        price: "$95.50"
-    },
-    {
-        image: "./images/arivals2.png",
-        name: "Rowen Rose",
-        price: "$95.50"
-    },
-]
+//       totalEl.textContent = `$${itemTotal.toFixed(2)}`;
+//       total += itemTotal;
+//     });
 
-const productsDiv = document.getElementById("product");
-const mensDiv = document.getElementById("mens");
-const womanDiv = document.getElementById("woman");
+//     if (wrapCheckbox && wrapCheckbox.checked) {
+//       total += wrapPrice;
+//     }
 
-for (let i = 0; i < mens.length; i++) {
-    const men = mens[i];
-    mensDiv.innerHTML += `
-     <div class="arrivals__collect__card">
-        <div class="arrivals__card__header">
-            <img src="${men.Image}" alt="" height="352">
-        </div>
-        <div class="arrivals__card__body">
-            <div class="arrivals__card__bodyBox">
-                <p>${men.name}</p>
-                <div class="arrivals__card__star">
-                    <img src="./images/Vector.svg" alt="img">
-                                         <img src="./images/Vector.svg" alt="img">
-                                               <img src="./images/Vector.svg" alt="img">
-                                                <img src="./images/Vector.svg" alt="img">
-                                            <img src="./images/Vector.svg" alt="img">
-                </div>
-            </div>
-            <p class="arrivals__card__auther">Al Karam</p>
-
-            <p class="arrivals__card__costumer">(4.1k) Customer Reviews</p>
-        </div>
-        <div class="arrivals__card__footer">
-            <p class="arrivals__card__footerText">${men.price}</p>
-            <p class="arrivals__card__footerSold">Almost Sold Out</p>
-        </div>
-    
-    `
-}
-
-for (let i = 0; i < products.length; i++) {
-    const product = products[i];
-    productsDiv.innerHTML += `
-     <div class="arrivals__collect__card">
-        <div class="arrivals__card__header">
-            <img src="${product.imgage}" alt="">
-        </div>
-        <div class="arrivals__card__body">
-            <div class="arrivals__card__bodyBox">
-                <p>${product.name}</p>
-                <div class="arrivals__card__star">
-                         <img src="./images/Vector.svg" alt="img">
-                                         <img src="./images/Vector.svg" alt="img">
-                                               <img src="./images/Vector.svg" alt="img">
-                                                <img src="./images/Vector.svg" alt="img">
-                                            <img src="./images/Vector.svg" alt="img">
-                </div>
-            </div>
-            <p class="arrivals__card__auther">Al Karam</p>
-
-            <p class="arrivals__card__costumer">(4.1k) Customer Reviews</p>
-        </div>
-        <div class="arrivals__card__footer">
-            <p class="arrivals__card__footerText">${product.price}</p>
-            <button  class="arrivals__card__footerSold" onclick="addToCard(${i})">buy</button>
-        </div>
-    </div>
-
-    `
-}
-
-for (let i = 0; i < womens.length; i++) {
-    const women = womens[i];
-    womanDiv.innerHTML += `
-     <div class="arrivals__collect__card" >
-                                    <div class="arrivals__card__header">
-                                        <img src="${women.image}" alt="">
-                                    </div>
-                                    <div class="arrivals__card__body">
-                                        <div class="arrivals__card__bodyBox">
-                                            <p>${women.name}</p>
-                                            <div class="arrivals__card__star">
-                                                     <img src="./images/Vector.svg" alt="img">
-                                         <img src="./images/Vector.svg" alt="img">
-                                               <img src="./images/Vector.svg" alt="img">
-                                                <img src="./images/Vector.svg" alt="img">
-                                            <img src="./images/Vector.svg" alt="img">
-                                            </div>
-                                        </div>
-                                        <p class="arrivals__card__auther">Al Karam</p>
-
-                                        <p class="arrivals__card__costumer">(4.1k) Customer Reviews</p>
-                                    </div>
-                                    <div class="arrivals__card__footer">
-                                        <p class="arrivals__card__footerText">${women.price}</p>
-                                        <p class="arrivals__card__footerSold">Almost Sold Out</p>
-                                    </div>
-                                </div>
-    `
-}
-
-const cardDiv = document.getElementById("card");
-
-let cards = [
-
-];
-
-let restard = () => {
-
-    cardDiv.innerHTML = ``;
-
-    for (let i = 0; i < cards.length; i++) {
-
-        const product = cards[i];
-
-        cardDiv.innerHTML += `
-        <div class="shopCard__box">
-                            <div class="shopCard__box__header">
-                                <p class="shopCard__header__text">Product</p>
-                                <p class="shopCard__header__text">Price</p>
-                                <p class="shopCard__header__text">Quantity</p>
-                                <p class="shopCard__header__text">Total</p>
-                            </div>
-
-                            <div class="shopCard__box__body">
-                                <div class="shopCard__body__prod">
-                                    <div>
-                                        <img src="${product.imgage}" alt="" width="170">
-                                    </div>
-                                    <div class="shopCard__body__prodText">
-                                        <h5>${product.name}</h5>
-                                        <p>Color : Red</p>
-                                        <p id="CardRemove" onclick="remove(${i})">Remove</p>
-                                    </div>
-                                </div>
-                                <p class="shopCard__body__price" id="cardMon">${product.price}</p>
-                                <div class="shopCard__body__Quantity">
-                                    <div class="products__quantity__main">
-                                        <div class="products__quantity__box">
-                                            <button class="btnMinus">-</button>
-                                            <p class="textNumber">1</p>
-                                            <button class="btnPlus">+</button>
-                                        </div>
-                                    </div>
-                                </div>
-                                <p class="shopCard__body__total" id="">${product.price}</p>
-                            </div>
-
-                            <div class="shopCard__box__footer">
-
-                                <div class="shopCard__box__footer__box">
-                                    <div class="shopping__body">
-                                        <div>
-                                            <input type="checkbox" class="shopping__checkbox">
-                                        </div>
-                                        <p class="shopping__text">For <b>$10.00</b> please wrap the product</p>
-                                    </div>
-                                    <div class="shopping__footer">
-                                        <div class="shopping__footer__top">
-                                            <p>Subtotal</p>
-                                            <p>$100.00</p>
-                                        </div>
-                                        <button class="shopping__checkoutbtn" data-switcher
-                                            data-tab="9">Checkout</button>
-                                        <a href="#" class="shopping__href">View Cart</a>
-                                    </div>
-                                </div>
-
-                            </div>
-                        </div>
-        `
-    }
-
- document.addEventListener("DOMContentLoaded", () => {
-  const wrapCheckbox = document.querySelector(".shopping__checkbox");
-  const subtotalEl = document.querySelector(".shopping__footer__top p:last-child");
-  const checkoutBtn = document.querySelector(".shopping__checkoutbtn");
-
-  const wrapPrice = 10;
-
-  function updateTotals() {
-    let total = 0;
-
-    // Har bir mahsulot bo‘yicha hisoblaymiz
-    document.querySelectorAll(".shopCard__box__body").forEach(box => {
-      const priceEl = box.querySelector(".shopCard__body__price");
-      const totalEl = box.querySelector(".shopCard__body__total");
-      const quantityEl = box.querySelector(".textNumber");
-
-      const unitPrice = parseFloat(priceEl.textContent.replace("$", ""));
-      const quantity = parseInt(quantityEl.textContent);
-      const itemTotal = unitPrice * quantity;
-
-      totalEl.textContent = `$${itemTotal.toFixed(2)}`;
-      total += itemTotal;
-    });
-
-    if (wrapCheckbox && wrapCheckbox.checked) {
-      total += wrapPrice;
-    }
-
-    subtotalEl.textContent = `$${total.toFixed(2)}`;
-  }
+//     subtotalEl.textContent = `$${total.toFixed(2)}`;
+//   }
 
   
-  document.querySelectorAll(".products__quantity__box").forEach(box => {
-    const plusBtn = box.querySelector(".btnPlus");
-    const minusBtn = box.querySelector(".btnMinus");
-    const quantityEl = box.querySelector(".textNumber");
+//   document.querySelectorAll(".products__quantity__box").forEach(box => {
+//     const plusBtn = box.querySelector(".btnPlus");
+//     const minusBtn = box.querySelector(".btnMinus");
+//     const quantityEl = box.querySelector(".textNumber");
 
-    let quantity = parseInt(quantityEl.textContent);
+//     let quantity = parseInt(quantityEl.textContent);
 
-    plusBtn.addEventListener("click", () => {
-      quantity++;
-      quantityEl.textContent = quantity;
-      updateTotals();
-    });
+//     plusBtn.addEventListener("click", () => {
+//       quantity++;
+//       quantityEl.textContent = quantity;
+//       updateTotals();
+//     });
 
-    minusBtn.addEventListener("click", () => {
-      if (quantity > 1) {
-        quantity--;
-        quantityEl.textContent = quantity;
-        updateTotals();
-      }
-    });
-  });
+//     minusBtn.addEventListener("click", () => {
+//       if (quantity > 1) {
+//         quantity--;
+//         quantityEl.textContent = quantity;
+//         updateTotals();
+//       }
+//     });
+//   });
 
-  if (wrapCheckbox) {
-    wrapCheckbox.addEventListener("change", updateTotals);
-  }
+//   if (wrapCheckbox) {
+//     wrapCheckbox.addEventListener("change", updateTotals);
+//   }
 
-  updateTotals();
+//   updateTotals();
 
   
-  const modal = document.getElementById("modalMessage");
-  if (checkoutBtn && modal) {
-    checkoutBtn.addEventListener("click", () => {
-      modal.style.display = "flex";
-      setTimeout(() => {
-        modal.style.display = "none";
-      }, 3000);
-    });
-  }
-});
+//   const modal = document.getElementById("modalMessage");
+//   if (checkoutBtn && modal) {
+//     checkoutBtn.addEventListener("click", () => {
+//       modal.style.display = "flex";
+//       setTimeout(() => {
+//         modal.style.display = "none";
+//       }, 3000);
+//     });
+//   }
+// });
 
-}
-function addToCard(index) {
-    const product = products[index];
-    cards.push(product);
-    alert("Mahsulot savatga qoshildi !");
-    restard();
-}
+// }
+// function addToCard(index) {
+//     const product = products[index];
+//     cards.push(product);
+//     alert("Mahsulot savatga qoshildi !");
+//     restard();
+// }
 
 
 function remove(index) {
@@ -1087,4 +811,183 @@ function remove(index) {
     restard();
 }
 
+// ---------------------- PRODUCT DATA ----------------------
+const mens = [
+  { image: "./images/arivals2.png", name: "Dolce & Gabbana", price: "\$95.50" },
+    { image: "./images/arivasl.png", name: "Altuzarra", price: "\$95.50" },
+    { image: "./images/arivals1.png", name: "Bottega Veneta", price: "\$95.50" },
+    { image: "./images/arivals5.png", name: "Miu Miu", price: "\$95.50" },
+    { image: "./images/arivals3.png", name: "Prada", price: "\$95.50" },
+    { image: "./images/arivals4.png", name: "Rowen Rose", price: "\$95.50" },
+];
 
+let products = [
+    { image: "./images/arivasl.png", name: "Dolce & Gabbana", price: "\$95.50" },
+    { image: "./images/arivals1.png", name: "Altuzarra", price: "\$95.50" },
+    { image: "./images/arivals2.png", name: "Bottega Veneta", price: "\$95.50" },
+    { image: "./images/arivals3.png", name: "Miu Miu", price: "\$95.50" },
+    { image: "./images/arivals4.png", name: "Prada", price: "\$95.50" },
+    { image: "./images/arivals5.png", name: "Rowen Rose", price: "\$95.50" },
+];
+
+const womens = [
+    { image: "./images/arivasl.png", name: "Dolce & Gabbana", price: "\$95.50" },
+    { image: "./images/arivals5.png", name: "Altuzarra", price: "\$95.50" },
+    { image: "./images/arivals3.png", name: "Bottega Veneta", price: "\$95.50" },
+    { image: "./images/arivals2.png", name: "Miu Miu", price: "\$95.50" },
+    { image: "./images/arivals4.png", name: "Prada", price: "\$95.50" },
+    { image: "./images/arivals1.png", name: "Rowen Rose", price: "\$95.50" },
+];
+
+// ---------------------- RENDER PRODUCTS ----------------------
+const productsDiv = document.getElementById("product");
+const mensDiv = document.getElementById("mens");
+const womanDiv = document.getElementById("woman");
+
+function renderProducts(productArray, container) {
+    productArray.forEach((product, index) => {
+        container.innerHTML += `
+            <div class="arrivals__collect__card">
+                <div class="arrivals__card__header">
+                    <img src="${product.Image || product.image}" alt="" height="352">
+                </div>
+                <div class="arrivals__card__body">
+                    <div class="arrivals__card__bodyBox">
+                        <p>${product.name}</p>
+                        <div class="arrivals__card__star">
+                            <img src="./images/Vector.svg" alt="img">
+                           <img src="./images/Vector.svg" alt="img">
+                        <img src="./images/Vector.svg" alt="img">
+                           <img src="./images/Vector.svg" alt="img">
+                           <img src="./images/Vector.svg" alt="img">
+                        </div>
+                    </div>
+                    <p class="arrivals__card__auther">Al Karam</p>
+                    <p class="arrivals__card__costumer">(4.1k) Customer Reviews</p>
+                </div>
+                <div class="arrivals__card__footer">
+                    <p class="arrivals__card__footerText">${product.price}</p>
+                    ${container === productsDiv ? `<button class="arrivals__card__footerSold" onclick="addToCard(${index})">Buy</button>` : `<p class="arrivals__card__footerSold">Almost Sold Out</p>`}
+                </div>
+            </div>
+        `;
+    });
+}
+
+renderProducts(mens, mensDiv);
+renderProducts(products, productsDiv);
+renderProducts(womens, womanDiv);
+
+// ---------------------- CART FUNCTIONALITY ----------------------
+const cardDiv = document.getElementById("card");
+let cards = [];
+
+function restard() {
+    cardDiv.innerHTML = "";
+    let subtotal = 0;
+
+    cards.forEach((product, i) => {
+        const price = parseFloat(product.price.replace("$", ""));
+        subtotal += price;
+
+        cardDiv.innerHTML += `
+            <div class="shopCard__box">
+                <div class="shopCard__box__header">
+                    <p class="shopCard__header__text">Product</p>
+                    <p class="shopCard__header__text">Price</p>
+                    <p class="shopCard__header__text">Quantity</p>
+                    <p class="shopCard__header__text">Total</p>
+                </div>
+                <div class="shopCard__box__body">
+                    <div class="shopCard__body__prod">
+                        <div>
+                            <img src="${product.image}" alt="" width="170">
+                        </div>
+                        <div class="shopCard__body__prodText">
+                            <h5>${product.name}</h5>
+                            <p>Color: Red</p>
+                            <p id="CardRemove" onclick="remove(${i})">Remove</p>
+                        </div>
+                    </div>
+                    <p class="shopCard__body__price">${product.price}</p>
+                    <div class="shopCard__body__Quantity">
+                        <div class="products__quantity__main">
+                            <div class="products__quantity__box">
+                                <button onclick="updateQuantity(${i}, -1)">-</button>
+                                <p>${product.quantity || 1}</p>
+                                <button onclick="updateQuantity(${i}, 1)">+</button>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="shopCard__body__total">${(price * (product.quantity || 1)).toFixed(2)}</p>
+                </div>
+            </div>
+        `;
+    });
+
+    cardDiv.innerHTML += `
+        <div class="shopCard__box__footer">
+            <div class="shopping__footer__top">
+                <p>Subtotal</p>
+                <p>${subtotal.toFixed(2)}</p>
+            </div>
+            <button class="shopping__checkoutbtn" onclick="checkout()">Checkout</button>
+            <a href="#" class="shopping__href">View Cart</a>
+        </div>
+    `;
+}
+
+function addToCard(index) {
+    const product = { ...products[index], quantity: 1 }; // Добавляем количество
+    const existingProductIndex = cards.findIndex(item => item.name === product.name);
+
+    if (existingProductIndex > -1) {
+        cards[existingProductIndex].quantity += 1; // Увеличиваем количество, если продукт уже в корзине
+    } else {
+        cards.push(product); // Добавляем новый продукт с количеством 1
+    }
+    alert("Product added to cart!");
+    restard();
+}
+
+function remove(index) {
+    cards.splice(index, 1);
+    restard();
+}
+
+function updateQuantity(index, change) {
+    if (change === -1 && cards[index].quantity === 1) {
+        remove(index);
+    } else {
+        cards[index].quantity += change;
+        restard();
+    }
+}
+
+// ---------------------- CHECKOUT FUNKSIYASI ----------------------
+function checkout() {
+    if (cards.length === 0) {
+        alert("Sizning korzinkangiz bo'sh!");
+    } else {
+        let purchasedItems = cards.map(item => `${item.name} (${item.quantity || 1} ta)`).join(", ");
+        alert(`Sizning buyurtmangiz uchun rahmat! Harid qilindi: ${purchasedItems}`);
+        cards = []; // Buyurtma berilgandan so'ng korzinkani tozalaymiz
+        restard(); // Korzinani yangilaymiz
+    }
+}
+
+// ---------------------- CHECKOUT FUNCTIONALITY ----------------------
+function checkout() {
+    if (cards.length === 0) {
+        alert("Your cart is empty!");
+    } else {
+        alert("Thank you for your purchase!");
+        cards = []; // Очищаем корзину после оформления заказа
+        restard(); // Обновляем отображение корзины
+    }
+}
+
+
+ document.querySelector('.nav__logo').addEventListener('click', () => {
+    window.location.href = '/'; // yoki 'index.html'
+  });

@@ -1265,7 +1265,7 @@
                 </section>
 
                 <!-- ===== MONTHLY DEALS === -->
-                <section class="monthly__deals">
+                 <section class="monthly__deals">
                     <div class="monthly__container">
                         <div class="monthly__data">
                             <h1 class="monthly__title">Deals Of The Month</h1>
@@ -1318,6 +1318,7 @@
                                         <img src="./images/pop1.png" alt="img">
 
                                     </div>
+                                    
 
                                     <div class="slide fede">
                                         <img src="./images/pop1.png" alt="img">
@@ -1343,6 +1344,7 @@
                         </div>
                     </div>
                 </section>
+
 
                 <!-- ======= subscripe =========-->
                 <section class="subscripe">
@@ -1508,66 +1510,44 @@
 
 
             <div class="shopCard page" data-page="7">
-                <section class="shopCard">
-                    <div class="shopCard__container">
-                        <h1 class="chopCard__title">Shopping Cart</h1>
-                        <p class="chopCard__text">Home > Your Shopping Cart</p>
+          <section class="shopCard">
+  <div class="shopCard__container">
+    <h1 class="chopCard__title">Shopping Cart</h1>
+    <p class="chopCard__text">Home > Your Shopping Cart</p>
 
-                        <div class="shopCard__box">
-                            <div class="shopCard__box__header">
-                                <p class="shopCard__header__text">Product</p>
-                                <p class="shopCard__header__text">Price</p>
-                                <p class="shopCard__header__text">Quantity</p>
-                                <p class="shopCard__header__text">Total</p>
-                            </div>
+    <div class="shopCard__box">
+      <div class="shopCard__box__header">
+        <p class="shopCard__header__text">Product</p>
+        <p class="shopCard__header__text">Price</p>
+        <p class="shopCard__header__text">Quantity</p>
+        <p class="shopCard__header__text">Total</p>
+      </div>
 
-                            <div class="shopCard__box__body">
-                                <div class="shopCard__body__prod">
-                                    <div>
-                                        <img src="./images/rp1.png" alt="" width="150">
-                                    </div>
-                                    <div class="shopCard__body__prodText">
-                                        <h5>Mini dress with ruffled straps</h5>
-                                        <p>Color : Red</p>
-                                        <p class ="CardRemove">Remove</p>
-                                    </div>
-                                </div>
-                                <p class="shopCard__body__price">$14.90</p>
-                                <div class="shopCard__body__Quantity">
-                                    <div class="products__quantity__main">
-                                        <div class="products__quantity__box">
-                                            <button class="minus">-</button>
-                                            <p class="number">1</p>
-                                            <button class="plus">+</button>
-                                        </div>
-                                    </div>
-                                </div>
-                                <p class="shopCard__body__total">$14.90</p>
-                            </div>
+      <!-- 🛒 Barcha mahsulotlar shu bitta konteyner ichida -->
+      <div class="shopCard__box__body" id="cart-body">
+        <!-- JavaScript orqali mahsulotlar shu yerga yuklanadi -->
+      </div>
 
-                            <div class="shopCard__box__footer">
+      <div class="shopCard__box__footer">
+        <div class="shopCard__box__footer__box">
+          <div class="shopping__body">
+            <input type="checkbox" class="shopping__checkbox" id="wrap-checkbox">
+            <p class="shopping__text">For <b>$10.00</b> please wrap the product</p>
+          </div>
+          <div class="shopping__footer">
+            <div class="shopping__footer__top">
+              <p>Subtotal</p>
+              <p id="subtotal-amount">$0.00</p>
+            </div>
+            <button class="shopping__checkoutbtn">Checkout</button>
+            <a href="#" class="shopping__href">View Cart</a>
+          </div>
+        </div>
+      </div>
 
-                                <div class="shopCard__box__footer__box">
-                                    <div class="shopping__body">
-                                        <div>
-                                            <input type="checkbox" class="shopping__checkbox">
-                                        </div>
-                                        <p class="shopping__text">For <b>$10.00</b> please wrap the product</p>
-                                    </div>
-                                    <div class="shopping__footer">
-                                        <div class="shopping__footer__top">
-                                            <p>Subtotal</p>
-                                            <p>$100.00</p>
-                                        </div>
-                                        <button class="shopping__checkoutbtn">Checkout</button>
-                                        <a href="#" class="shopping__href">View Cart</a>
-                                    </div>
-                                </div>
-
-                            </div>
-                        </div>
-                    </div>
-                </section>
+    </div>
+  </div>
+</section>
 
                 <!-- ======= subscripe =========-->
                 <section class="subscripe">
@@ -1796,6 +1776,14 @@
 
 
 <script>
+   // Ikkala tugmani ham tanlab olaylik
+  const buttons = document.querySelectorAll('.monthly__shopbtn, .col__body__btn');
+
+  buttons.forEach(button => {
+    button.addEventListener('click', () => {
+      document.querySelector('.arrivals').scrollIntoView({ behavior: 'smooth' });
+    });
+  });
   document.addEventListener("DOMContentLoaded", () => {
     const minusBtn = document.querySelector(".minus");
     const plusBtn = document.querySelector(".plus");
@@ -1860,7 +1848,269 @@
     updateCart();
   });
 
+   document.querySelector('.subscripe__btn').addEventListener('click', function () {
+        const email = document.querySelector('.subscripe__input').value;
+        if (email) {
+            alert('Thanks for subscribing, ' + email + '!');
+        } else {
+            alert('Please enter a valid email address.');
+        }
+    });
+
+//   document.querySelector('.monthly__shopbtn').addEventListener('click', function () {
+//     // Products tabni topamiz
+//     const targetTab = document.querySelector('.nav__item[data-tab="3"]');
+
+//     if (targetTab) {
+//       targetTab.click(); // Tabni avtomatik bosamiz
+//     } else {
+//       console.warn('Products tab topilmadi!');
+//     }
+//   });
+//     // Savatni localStorage'da saqlash
+//   function addToCart(product) {
+//     let cart = JSON.parse(localStorage.getItem('cart')) || [];
+
+//     // Agar mahsulot allaqachon mavjud bo‘lsa, faqat miqdorini oshiramiz
+//     let existing = cart.find(item => item.id === product.id);
+//     if (existing) {
+//       existing.quantity += 1;
+//     } else {
+//       cart.push({...product, quantity: 1});
+//     }
+
+//     localStorage.setItem('cart', JSON.stringify(cart));
+//     alert(product.name + " savatga qo‘shildi!");
+//   }
+
+//   // Tugmani bosganda mahsulotni olish
+//   document.querySelector('.monthly__shopbtn').addEventListener('click', function () {
+//     const btn = this;
+//     const product = {
+//       id: btn.getAttribute('data-id'),
+//       name: btn.getAttribute('data-name'),
+//       price: parseFloat(btn.getAttribute('data-price'))
+//     };
+
+// //     addToCart(product);
+//   });
   
+  // Mahsulotni localStorage orqali savatga qo‘shish
+  function addToCart(product) {
+    let cart = JSON.parse(localStorage.getItem('cart')) || [];
+
+    // Agar mahsulot mavjud bo‘lsa, miqdorini oshiramiz
+    const existing = cart.find(item => item.id === product.id);
+    if (existing) {
+      existing.quantity += 1;
+    } else {
+      cart.push({ ...product, quantity: 1 });
+    }
+
+    localStorage.setItem('cart', JSON.stringify(cart));
+    updateCartCount();
+    alert(product.name + ' savatga qo‘shildi!');
+  }
+
+  // Tugmalarni tinglash
+  document.querySelectorAll('.add-to-cart').forEach(button => {
+    button.addEventListener('click', function () {
+      const product = {
+        id: this.dataset.id,
+        name: this.dataset.name,
+        price: parseFloat(this.dataset.price)
+      };
+
+      addToCart(product);
+    });
+  });
+
+  // Savat belgisidagi sonni yangilash
+  function updateCartCount() {
+    const cart = JSON.parse(localStorage.getItem('cart')) || [];
+    const totalItems = cart.reduce((acc, item) => acc + item.quantity, 0);
+    const cartCount = document.querySelector('.cart-count');
+    if (cartCount) {
+      cartCount.textContent = totalItems;
+    }
+  }
+
+//   // Sahifa yuklanganda savatni ko‘rsatish
+//   document.addEventListener('DOMContentLoaded', updateCartCount);
+
+//   // Mahsulotni cartga qo‘shish
+// function addToCart(product) {
+//   let cart = JSON.parse(localStorage.getItem('cart')) || [];
+
+//   cart.push(product);
+
+//   localStorage.setItem('cart', JSON.stringify(cart));
+// }
+// document.querySelectorAll('.monthly__shopbtn').forEach((btn) => {
+//   btn.addEventListener('click', () => {
+//     const product = {
+//       id: 1,
+//       name: 'Mini dress with ruffled straps',
+//       color: 'Red',
+//       price: 100,
+//       image: './images/rp1.png',
+//       quantity: 1
+//     };
+
+//     addToCart(product);
+//     window.location.href = 'checkout.html'; // Bitta checkout
+// //   });
+// });
+window.addEventListener('DOMContentLoaded', () => {
+  const cart = JSON.parse(localStorage.getItem('cart')) || [];
+  const container = document.querySelector('.chekout__card');
+
+  cart.forEach((item) => {
+    const productHTML = `
+      <div class="chekout__card__boxTop">
+        <img src="${item.image}" width="130">
+        <div class="chekout__card__topItem">
+          <h4>${item.name}</h4>
+          <p>${item.color}</p>
+        </div>
+        <p class="chekout__card__topMoney">$${item.price.toFixed(2)}</p>
+      </div>
+    `;
+    container.insertAdjacentHTML('beforeend', productHTML);
+  });
+});
+function calculateSubtotal() {
+  const cart = JSON.parse(localStorage.getItem('cart')) || [];
+  let subtotal = 0;
+  cart.forEach(item => {
+    subtotal += item.price * item.quantity;
+  });
+  document.getElementById('subtotal__content').textContent = `$${subtotal.toFixed(2)}`;
+  document.getElementById('Total__content').textContent = `$${(subtotal + 40).toFixed(2)}`; // + shipping
+}
+// Shopping Cart Functionality
+
+  document.addEventListener("DOMContentLoaded", () => {
+    const products = [
+      { id: 1, name: "Mini dress with ruffled straps", color: "Red", price: 14.9, image: "rp1.png", quantity: 1 },
+      { id: 2, name: "Black denim jacket", color: "Black", price: 19.9, image: "rp2.png", quantity: 1 }
+  
+    ];
+
+    const cartBody = document.querySelector(".shopCard__box__body");
+    const subtotalEl = document.getElementById("subtotal-amount");
+    const wrapCheckbox = document.getElementById("wrap-checkbox");
+
+    function renderCart() {
+      cartBody.innerHTML = "";
+
+      products.forEach(product => {
+        const total = (product.price * product.quantity).toFixed(2);
+        const item = document.createElement("div");
+        item.className = "shopCard__body__item";
+        item.innerHTML = `
+          <div class="shopCard__body__prod">
+            <img src="./images/${product.image}" width="100">
+            <div class="shopCard__body__prodText">
+              <h5>${product.name}</h5>
+              <p>Color: ${product.color}</p>
+              <p class="CardRemove" data-id="${product.id}">Remove</p>
+            </div>
+          </div>
+          <p>$${product.price.toFixed(2)}</p>
+          <div class="shopCard__body__Quantity">
+            <div class="products__quantity__box">
+              <button class="minus" data-id="${product.id}">-</button>
+              <p class="number">${product.quantity}</p>
+              <button class="plus" data-id="${product.id}">+</button>
+            </div>
+          </div>
+          <p>$${total}</p>
+        `;
+        cartBody.appendChild(item);
+      });
+
+      updateSubtotal();
+    }
+
+    function updateSubtotal() {
+      let subtotal = 0;
+      products.forEach(p => {
+        subtotal += p.price * p.quantity;
+      });
+      if (wrapCheckbox.checked) subtotal += 10;
+      subtotalEl.textContent = `$${subtotal.toFixed(2)}`;
+    }
+
+    cartBody.addEventListener("click", e => {
+      const id = parseInt(e.target.dataset.id);
+      const product = products.find(p => p.id === id);
+
+      if (e.target.classList.contains("plus")) {
+        product.quantity++;
+        renderCart();
+      } else if (e.target.classList.contains("minus")) {
+        if (product.quantity > 1) {
+          product.quantity--;
+          renderCart();
+        }
+      } else if (e.target.classList.contains("CardRemove")) {
+        const index = products.findIndex(p => p.id === id);
+        products.splice(index, 1);
+        renderCart();
+      }
+    });
+
+    wrapCheckbox.addEventListener("change", updateSubtotal);
+
+    document.querySelector(".shopping__checkoutbtn").addEventListener("click", () => {
+      alert("Checkout process started...");
+    });
+
+    renderCart();
+  });
+// ---------------------- CHECKOUT FUNKSIYASI ----------------------
+function checkout() {
+    if (cards.length === 0) {
+        alert("Sizning korzinkangiz bo'sh!");
+    } else {
+        // "Checkout" sahnasini ko'rsatamiz
+        document.querySelector(".checkout").style.display = "block"; // Checkout sahnasi ko'rsatiladi
+        updateCheckoutDetails(); // Checkout tafsilotlarini yangilaymiz
+    }
+}
+
+// Checkout tafsilotlarini yangilash funksiyasi
+function updateCheckoutDetails() {
+    const subtotal = cards.reduce((acc, item) => acc + parseFloat(item.price.replace("$", "")) * (item.quantity || 1), 0);
+    const shipping = 40.00; // Yuk tashish narxi
+    const total = subtotal + shipping;
+
+    document.getElementById("subtotal__content").innerText = `$${subtotal.toFixed(2)}`;
+    document.getElementById("shipping__content").innerText = `$${shipping.toFixed(2)}`;
+    document.getElementById("Total__content").innerText = `$${total.toFixed(2)}`;
+}
+
+// // "Pay Now" tugmasini bosganda
+// document.querySelector(".chekout__data").onsubmit = function(event) {
+//     event.preventDefault(); // Formani yuborishni to'xtatamiz
+
+//     const email = document.querySelector(".checkout__emaolInput").value;
+//     const firstName = document.querySelector(".chekout__F_Name").value;
+//     const lastName = document.querySelector(".chekout__L_Name").value;
+//     const address = document.querySelector(".checkout__delivery__top__body").value;
+//     const city = document.querySelector(".chekout__city").value;
+//     const postalCode = document.querySelector(".chekout__pastal").value;
+
+//     let purchasedItems = cards.map(item => `${item.name} (${item.quantity || 1} ta)`).join(", ");
+//     alert(`Sizning buyurtmangiz uchun rahmat, ${firstName}! Harid qilindi: ${purchasedItems}. Manzil: ${address}, Shahar: ${city}, Postal Code: ${postalCode}.`);
+
+//     cards = []; // Buyurtma berilgandan so'ng korzinkani tozalaymiz
+//     restard(); // Korzinani yangilaymiz
+//     document.querySelector(".checkout").style.display = "none"; // Checkout sahnasini yopamiz
+// }
+
+
 </script>
 
 
